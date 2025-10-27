@@ -97,3 +97,4 @@ In `PinsScreen.js`:
 - **Pins don’t persist** → Confirm `await savePins(next)` and that you call `loadPins()` on mount.
 
 ---
+
